@@ -43,5 +43,11 @@
         "@actions/core": "^1.4.0",
         "date-fns": "^2.23.0",
         "fs-extra": "^10.0.0"
+    },
+    "pnpm": {
+        "overrides": {
+            "cross-spawn@<6.0.8": "^6.0.8",
+            "cross-spawn@>=7.0.0 <7.1.1": "^7.1.1"
+        }
     }
 }

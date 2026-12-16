@@ -49,5 +49,11 @@
         "luabundle": "^1.6.0",
         "luamin": "^1.0.4",
         "n-readlines": "^1.0.1"
+    },
+    "pnpm": {
+        "overrides": {
+            "cross-spawn@<6.0.8": "^6.0.8",
+            "cross-spawn@>=7.0.0 <7.1.1": "^7.1.1"
+        }
     }
 }
